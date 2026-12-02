@@ -1,0 +1,75 @@
+# Ghid sport pentru TV Mobile Romania
+# Ruleaza automat de 2 ori pe zi, descarca programul canalelor de sport,
+# construieste sport.json si il publica pe GitHub Pages.
+name: Ghid sport
+
+on:
+  schedule:
+    # Orele sunt UTC: 03:17 si 15:17 UTC = 05:17 si 17:17 ora Romaniei (iarna)
+    - cron: '17 3,15 * * *'
+  # Buton "Run workflow" in tab-ul Actions, pentru rulare manuala
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Codul acestui repo
+        uses: actions/checkout@v4
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Descarca iptv-org/epg (programul care citeste ghidurile)
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git grabber
+
+      - name: Instaleaza dependintele
+        working-directory: grabber
+        run: npm install
+
+      - name: Descarca programul TV (3 zile)
+        working-directory: grabber
+        # Daca o sursa pica, continuam: scriptul pastreaza ultimele date publicate
+        continue-on-error: true
+        run: npm run grab --- --channels=../sport.channels.xml --output=../guide.xml --days=3 --maxConnections=2 --delay=500
+
+      - name: Ghidul publicat anterior (pentru canalele fara date noi)
+        run: |
+          curl -fsSL "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/sport.json" -o previous.json \
+            || echo '{}' > previous.json
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Construieste sport.json
+        run: python scripts/build_sport_json.py --guide guide.xml --channels sport_channels.json --previous previous.json --out public/sport.json
+
+      - name: Pregateste publicarea
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publica pe GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

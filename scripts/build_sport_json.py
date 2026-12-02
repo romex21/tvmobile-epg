@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-Construieste sport.json (ghidul canalelor de sport) din guide.xml (format XMLTV).
+Construieste un ghid JSON (sport.json sau epg.json) din guide.xml (format XMLTV).
 
-- Pentru fiecare canal din sport_channels.json alege sursa cu cele mai multe emisiuni.
-- Pastreaza doar emisiunile care nu s-au terminat, pe urmatoarele 72 de ore.
+- Pentru fiecare canal din lista de canale (sport_channels.json / epg_channels.json)
+  alege sursa cu cele mai multe emisiuni.
+- Pastreaza doar emisiunile care nu s-au terminat, pe urmatoarele --hours ore (implicit 72).
 - Daca un canal nu are date noi (sursa a picat), pastreaza datele lui din ghidul
   publicat anterior (previous.json), ca aplicatia sa arate ultimele date.
 
@@ -18,7 +19,7 @@ import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-WINDOW_SECONDS = 72 * 3600
+WINDOW_SECONDS = 72 * 3600  # se poate schimba cu --hours
 XMLTV_TIME = re.compile(r"^(\d{14})\s*([+-]\d{4})?")
 
 
@@ -67,7 +68,7 @@ def read_guide(path):
 
 
 def in_window(programmes, now):
-    """Doar emisiunile neterminate din urmatoarele 72h, sortate, fara dubluri."""
+    """Doar emisiunile neterminate din fereastra aleasa, sortate, fara dubluri."""
     seen = set()
     result = []
     for p in sorted(programmes, key=lambda x: (x["s"], x["t"])):
@@ -105,8 +106,12 @@ def main():
     parser.add_argument("--guide", required=True, help="guide.xml descarcat de iptv-org/epg")
     parser.add_argument("--channels", required=True, help="sport_channels.json")
     parser.add_argument("--previous", help="sport.json publicat anterior (optional)")
-    parser.add_argument("--out", required=True, help="unde se scrie sport.json")
+    parser.add_argument("--out", required=True, help="unde se scrie ghidul JSON")
+    parser.add_argument("--hours", type=int, default=72, help="cate ore de program se pastreaza (implicit 72)")
     args = parser.parse_args()
+
+    global WINDOW_SECONDS
+    WINDOW_SECONDS = args.hours * 3600
 
     now = int(time.time())
     with open(args.channels, encoding="utf-8") as handle:

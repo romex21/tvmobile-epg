@@ -1,0 +1,16 @@
+{
+  "_info": "Canalele din ghidul sport, in ordinea din aplicatie. 'sources' = ID-urile din sport.channels.xml, in ordinea preferata.",
+  "channels": [
+    { "id": "digisport1", "name": "Digi Sport 1", "group": "Digi Sport", "sources": ["programetv.DigiSport1", "epgshare.DigiSport1", "epgshare.DigiSport1HD"] },
+    { "id": "digisport2", "name": "Digi Sport 2", "group": "Digi Sport", "sources": ["programetv.DigiSport2", "epgshare.DigiSport2", "epgshare.DigiSport2HD"] },
+    { "id": "digisport3", "name": "Digi Sport 3", "group": "Digi Sport", "sources": ["programetv.DigiSport3", "epgshare.DigiSport3", "epgshare.DigiSport3HD"] },
+    { "id": "digisport4", "name": "Digi Sport 4", "group": "Digi Sport", "sources": ["programetv.DigiSport4", "epgshare.DigiSport4", "epgshare.DigiSport4HD"] },
+    { "id": "primasport1", "name": "Prima Sport 1", "group": "Prima Sport", "sources": ["programetv.PrimaSport1", "epgshare.PrimaSport1", "epgshare.PrimaSport1HD"] },
+    { "id": "primasport2", "name": "Prima Sport 2", "group": "Prima Sport", "sources": ["programetv.PrimaSport2", "epgshare.PrimaSport2", "epgshare.PrimaSport2HD"] },
+    { "id": "primasport3", "name": "Prima Sport 3", "group": "Prima Sport", "sources": ["programetv.PrimaSport3", "epgshare.PrimaSport3", "epgshare.PrimaSport3HD"] },
+    { "id": "primasport4", "name": "Prima Sport 4", "group": "Prima Sport", "sources": ["programetv.PrimaSport4", "epgshare.PrimaSport4", "epgshare.PrimaSport4HD"] },
+    { "id": "eurosport1", "name": "Eurosport 1", "group": "Eurosport", "sources": ["programetv.Eurosport1", "epgshare.Eurosport1", "epgshare.Eurosport1HD"] },
+    { "id": "eurosport2", "name": "Eurosport 2", "group": "Eurosport", "sources": ["programetv.Eurosport2", "epgshare.Eurosport2", "epgshare.Eurosport2HD"] },
+    { "id": "proarena", "name": "Pro Arena", "group": "Pro Arena", "sources": ["programetv.ProArena", "epgshare.ProArena", "epgshare.ProArenaHD"] }
+  ]
+}

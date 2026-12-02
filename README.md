@@ -23,6 +23,6 @@ Aplicația TV Mobile Romania descarcă fișierul, îl păstrează local și arat
 - **Rulare manuală:** Actions → Ghid sport → Run workflow.
 - **Dacă o sursă pică**, scriptul păstrează ultimele emisiuni publicate pentru canalele fără date noi.
 - **GitHub trimite email** când o rulare eșuează.
-- **După 60 de zile fără activitate în repo**, GitHub oprește joburile programate din repo-urile publice.
-  Fă o mică modificare o dată pe lună (de ex. editezi acest README) sau, dacă s-a oprit,
-  intră în Actions → Ghid sport → Enable workflow.
+- **Repo-ul se ține singur activ:** GitHub oprește joburile programate după 60 de zile fără activitate,
+  așa că jobul `keepalive` face un commit mic în `.keepalive` când ultimul commit e mai vechi de 50 de zile.
+  Dacă totuși s-a oprit, intră în Actions → Ghid sport → Enable workflow.

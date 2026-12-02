@@ -73,3 +73,27 @@ jobs:
       - name: Publica pe GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Pastreaza repo-ul activ: GitHub opreste rularea automata dupa 60 de zile fara activitate.
+  # Daca ultimul commit e mai vechi de 50 de zile, face un commit mic in fisierul .keepalive.
+  keepalive:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Codul acestui repo
+        uses: actions/checkout@v4
+
+      - name: Commit automat daca repo-ul n-a avut activitate 50 de zile
+        run: |
+          last=$(git log -1 --format=%ct)
+          age=$(( ( $(date +%s) - last ) / 86400 ))
+          echo "Ultimul commit: acum $age zile"
+          if [ "$age" -ge 50 ]; then
+            date -u +"%Y-%m-%dT%H:%M:%SZ" > .keepalive
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add .keepalive
+            git commit -m "Keepalive: repo activ (commit automat)"
+            git push
+          fi

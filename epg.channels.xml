@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canalele din aplicatie cu ghid TV (format iptv-org/epg). Surse: programetv.ro, apoi epgshare01.online RO1 si RO2. -->
+<channels>
+  <channel site="programetv.ro" site_id="pro-tv" lang="ro" xmltv_id="programetv.pro-tv">Pro TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#PRO.TV.ro" lang="ro" xmltv_id="epgshare.pro-tv">Pro TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#PRO.TV.HD.ro" lang="ro" xmltv_id="epgshare.pro-tv.2">Pro TV</channel>
+  <channel site="programetv.ro" site_id="antena-1" lang="ro" xmltv_id="programetv.antena-1">Antena 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#Antena.1.ro" lang="ro" xmltv_id="epgshare.antena-1">Antena 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#Antena.1.HD.ro" lang="ro" xmltv_id="epgshare.antena-1.2">Antena 1</channel>
+  <channel site="programetv.ro" site_id="tvr-1" lang="ro" xmltv_id="programetv.tvr-1">TVR 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#TVR.1.ro" lang="ro" xmltv_id="epgshare.tvr-1">TVR 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#TVR.1.HD.ro" lang="ro" xmltv_id="epgshare.tvr-1.2">TVR 1</channel>
+  <channel site="programetv.ro" site_id="tvr-2" lang="ro" xmltv_id="programetv.tvr-2">TVR 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#TVR.2.ro" lang="ro" xmltv_id="epgshare.tvr-2">TVR 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#TVR.2.HD.ro" lang="ro" xmltv_id="epgshare.tvr-2.2">TVR 2</channel>
+  <channel site="programetv.ro" site_id="tvr-3" lang="ro" xmltv_id="programetv.tvr-3">TVR 3</channel>
+  <channel site="epgshare01.online" site_id="RO1#TVR.3.ro" lang="ro" xmltv_id="epgshare.tvr-3">TVR 3</channel>
+  <channel site="programetv.ro" site_id="tvr-international" lang="ro" xmltv_id="programetv.tvr-international">TVR International</channel>
+  <channel site="epgshare01.online" site_id="RO1#TVR.International.ro" lang="ro" xmltv_id="epgshare.tvr-international">TVR International</channel>
+  <channel site="programetv.ro" site_id="kanal-d" lang="ro" xmltv_id="programetv.kanal-d">Kanal D</channel>
+  <channel site="epgshare01.online" site_id="RO1#Kanal.D.ro" lang="ro" xmltv_id="epgshare.kanal-d">Kanal D</channel>
+  <channel site="epgshare01.online" site_id="RO1#Kanal.D.HD.ro" lang="ro" xmltv_id="epgshare.kanal-d.2">Kanal D</channel>
+  <channel site="epgshare01.online" site_id="RO1#Kanal.D2.ro" lang="ro" xmltv_id="epgshare.kanal-d2">Kanal D2</channel>
+  <channel site="epgshare01.online" site_id="RO1#Kanal.D2.HD.ro" lang="ro" xmltv_id="epgshare.kanal-d2.2">Kanal D2</channel>
+  <channel site="epgshare01.online" site_id="RO2#Kanal.D2.(HD).ro" lang="ro" xmltv_id="epgshare2.kanal-d2">Kanal D2</channel>
+  <channel site="programetv.ro" site_id="prima-tv" lang="ro" xmltv_id="programetv.prima-tv">Prima TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.TV.ro" lang="ro" xmltv_id="epgshare.prima-tv">Prima TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.TV.HD.ro" lang="ro" xmltv_id="epgshare.prima-tv.2">Prima TV</channel>
+  <channel site="programetv.ro" site_id="national-tv" lang="ro" xmltv_id="programetv.national-tv">National TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#National.TV.ro" lang="ro" xmltv_id="epgshare.national-tv">National TV</channel>
+  <channel site="programetv.ro" site_id="national-24-plus" lang="ro" xmltv_id="programetv.national-24-plus">National 24 Plus</channel>
+  <channel site="epgshare01.online" site_id="RO1#National.24.Plus.ro" lang="ro" xmltv_id="epgshare.national-24-plus">National 24 Plus</channel>
+  <channel site="programetv.ro" site_id="antena-stars" lang="ro" xmltv_id="programetv.antena-stars">Antena Stars</channel>
+  <channel site="epgshare01.online" site_id="RO1#Antena.Stars.ro" lang="ro" xmltv_id="epgshare.antena-stars">Antena Stars</channel>
+  <channel site="epgshare01.online" site_id="RO1#Antena.Stars.HD.ro" lang="ro" xmltv_id="epgshare.antena-stars.2">Antena Stars</channel>
+  <channel site="epgshare01.online" site_id="RO1#Canal.33.ro" lang="ro" xmltv_id="epgshare.canal-33">Canal 33</channel>
+  <channel site="programetv.ro" site_id="realitatea-plus" lang="ro" xmltv_id="programetv.realitatea-plus">Realitatea TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Realitatea.Plus.ro" lang="ro" xmltv_id="epgshare.realitatea-plus">Realitatea TV</channel>
+  <channel site="programetv.ro" site_id="antena-3-cnn" lang="ro" xmltv_id="programetv.antena-3-cnn">Antena 3 CNN</channel>
+  <channel site="epgshare01.online" site_id="RO1#Antena.3.CNN.ro" lang="ro" xmltv_id="epgshare.antena-3-cnn">Antena 3 CNN</channel>
+  <channel site="epgshare01.online" site_id="RO1#Antena.3.CNN.HD.ro" lang="ro" xmltv_id="epgshare.antena-3-cnn.2">Antena 3 CNN</channel>
+  <channel site="programetv.ro" site_id="romania-tv" lang="ro" xmltv_id="programetv.romania-tv">România TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#România.TV.ro" lang="ro" xmltv_id="epgshare.romania-tv">România TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#România.TV.HD.ro" lang="ro" xmltv_id="epgshare.romania-tv.2">România TV</channel>
+  <channel site="programetv.ro" site_id="b1-tv" lang="ro" xmltv_id="programetv.b1-tv">B1 TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#B1.TV.ro" lang="ro" xmltv_id="epgshare.b1-tv">B1 TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#B1.TV.HD.ro" lang="ro" xmltv_id="epgshare.b1-tv.2">B1 TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.News.ro" lang="ro" xmltv_id="epgshare.prima-news">Prima News</channel>
+  <channel site="epgshare01.online" site_id="RO2#Prima.News.ro" lang="ro" xmltv_id="epgshare2.prima-news">Prima News</channel>
+  <channel site="programetv.ro" site_id="euronews" lang="ro" xmltv_id="programetv.euronews">Euronews România</channel>
+  <channel site="epgshare01.online" site_id="RO1#Euronews.Romania.ro" lang="ro" xmltv_id="epgshare.euronews">Euronews România</channel>
+  <channel site="epgshare01.online" site_id="RO1#Euronews.Romania.HD.ro" lang="ro" xmltv_id="epgshare.euronews.2">Euronews România</channel>
+  <channel site="programetv.ro" site_id="cnn" lang="ro" xmltv_id="programetv.cnn">CNN</channel>
+  <channel site="epgshare01.online" site_id="RO1#CNN.ro" lang="ro" xmltv_id="epgshare.cnn">CNN</channel>
+  <channel site="epgshare01.online" site_id="RO1#CNN.HD.ro" lang="ro" xmltv_id="epgshare.cnn.2">CNN</channel>
+  <channel site="epgshare01.online" site_id="RO1#BBC.News.ro" lang="ro" xmltv_id="epgshare.bbc-news">BBC News</channel>
+  <channel site="epgshare01.online" site_id="RO1#BBC.News.HD.ro" lang="ro" xmltv_id="epgshare.bbc-news.2">BBC News</channel>
+  <channel site="programetv.ro" site_id="discovery-channel" lang="ro" xmltv_id="programetv.discovery-channel">Discovery Channel</channel>
+  <channel site="epgshare01.online" site_id="RO1#Discovery.Channel.ro" lang="ro" xmltv_id="epgshare.discovery-channel">Discovery Channel</channel>
+  <channel site="epgshare01.online" site_id="RO2#Discovery.(HD).ro" lang="ro" xmltv_id="epgshare2.discovery-channel">Discovery Channel</channel>
+  <channel site="programetv.ro" site_id="discovery-science" lang="ro" xmltv_id="programetv.discovery-science">Discovery Science</channel>
+  <channel site="epgshare01.online" site_id="RO2#Discovery.Science.(HD).ro" lang="ro" xmltv_id="epgshare2.discovery-science">Discovery Science</channel>
+  <channel site="programetv.ro" site_id="id-investigation-discovery" lang="ro" xmltv_id="programetv.id-investigation">ID Investigation</channel>
+  <channel site="epgshare01.online" site_id="RO1#ID.Investigation.Discovery.ro" lang="ro" xmltv_id="epgshare.id-investigation">ID Investigation</channel>
+  <channel site="epgshare01.online" site_id="RO1#ID.Investigation.Discovery.HD.ro" lang="ro" xmltv_id="epgshare.id-investigation.2">ID Investigation</channel>
+  <channel site="programetv.ro" site_id="crime-investigation" lang="ro" xmltv_id="programetv.crime-investigation">Crime &amp; Investigation</channel>
+  <channel site="epgshare01.online" site_id="RO1#Crime.+.Investigation.ro" lang="ro" xmltv_id="epgshare.crime-investigation">Crime &amp; Investigation</channel>
+  <channel site="programetv.ro" site_id="cbs-reality" lang="ro" xmltv_id="programetv.cbs-reality">CBS Reality</channel>
+  <channel site="epgshare01.online" site_id="RO1#CBS.Reality.ro" lang="ro" xmltv_id="epgshare.cbs-reality">CBS Reality</channel>
+  <channel site="programetv.ro" site_id="history" lang="ro" xmltv_id="programetv.history">History Channel</channel>
+  <channel site="epgshare01.online" site_id="RO1#History.ro" lang="ro" xmltv_id="epgshare.history">History Channel</channel>
+  <channel site="epgshare01.online" site_id="RO1#History.HD.ro" lang="ro" xmltv_id="epgshare.history.2">History Channel</channel>
+  <channel site="programetv.ro" site_id="viasat-history" lang="ro" xmltv_id="programetv.viasat-history">Viasat History</channel>
+  <channel site="epgshare01.online" site_id="RO1#Viasat.History.ro" lang="ro" xmltv_id="epgshare.viasat-history">Viasat History</channel>
+  <channel site="epgshare01.online" site_id="RO1#Viasat.History.HD.ro" lang="ro" xmltv_id="epgshare.viasat-history.2">Viasat History</channel>
+  <channel site="programetv.ro" site_id="national-geographic" lang="ro" xmltv_id="programetv.national-geographic">National Geographic</channel>
+  <channel site="epgshare01.online" site_id="RO1#National.Geographic.ro" lang="ro" xmltv_id="epgshare.national-geographic">National Geographic</channel>
+  <channel site="epgshare01.online" site_id="RO1#National.Geographic.HD.ro" lang="ro" xmltv_id="epgshare.national-geographic.2">National Geographic</channel>
+  <channel site="programetv.ro" site_id="national-geographic-wild" lang="ro" xmltv_id="programetv.nat-geo-wild">Nat Geo Wild</channel>
+  <channel site="epgshare01.online" site_id="RO1#National.Geographic.Wild.ro" lang="ro" xmltv_id="epgshare.nat-geo-wild">Nat Geo Wild</channel>
+  <channel site="epgshare01.online" site_id="RO1#National.Geographic.Wild.HD.ro" lang="ro" xmltv_id="epgshare.nat-geo-wild.2">Nat Geo Wild</channel>
+  <channel site="programetv.ro" site_id="nat-geo-people" lang="ro" xmltv_id="programetv.nat-geo-people">Nat Geo People</channel>
+  <channel site="epgshare01.online" site_id="RO1#Nat.Geo.People.ro" lang="ro" xmltv_id="epgshare.nat-geo-people">Nat Geo People</channel>
+  <channel site="epgshare01.online" site_id="RO1#Nat.Geo.People.HD.ro" lang="ro" xmltv_id="epgshare.nat-geo-people.2">Nat Geo People</channel>
+  <channel site="programetv.ro" site_id="bbc-earth" lang="ro" xmltv_id="programetv.bbc-earth">BBC Earth</channel>
+  <channel site="epgshare01.online" site_id="RO1#BBC.Earth.ro" lang="ro" xmltv_id="epgshare.bbc-earth">BBC Earth</channel>
+  <channel site="epgshare01.online" site_id="RO1#BBC.Earth.HD.ro" lang="ro" xmltv_id="epgshare.bbc-earth.2">BBC Earth</channel>
+  <channel site="programetv.ro" site_id="viasat-nature" lang="ro" xmltv_id="programetv.viasat-nature">Viasat Nature</channel>
+  <channel site="epgshare01.online" site_id="RO1#Viasat.Nature.ro" lang="ro" xmltv_id="epgshare.viasat-nature">Viasat Nature</channel>
+  <channel site="epgshare01.online" site_id="RO1#Viasat.Nature.HD.ro" lang="ro" xmltv_id="epgshare.viasat-nature.2">Viasat Nature</channel>
+  <channel site="programetv.ro" site_id="viasat-explore" lang="ro" xmltv_id="programetv.viasat-explore">Viasat Explorer</channel>
+  <channel site="epgshare01.online" site_id="RO1#Viasat.Explore.ro" lang="ro" xmltv_id="epgshare.viasat-explore">Viasat Explorer</channel>
+  <channel site="epgshare01.online" site_id="RO1#Viasat.Explore.HD.ro" lang="ro" xmltv_id="epgshare.viasat-explore.2">Viasat Explorer</channel>
+  <channel site="programetv.ro" site_id="digi-life" lang="ro" xmltv_id="programetv.digi-life">Digi Life</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Life.ro" lang="ro" xmltv_id="epgshare.digi-life">Digi Life</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Life.HD.ro" lang="ro" xmltv_id="epgshare.digi-life.2">Digi Life</channel>
+  <channel site="programetv.ro" site_id="digi-world" lang="ro" xmltv_id="programetv.digi-world">Digi World</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.World.ro" lang="ro" xmltv_id="epgshare.digi-world">Digi World</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.World.HD.ro" lang="ro" xmltv_id="epgshare.digi-world.2">Digi World</channel>
+  <channel site="programetv.ro" site_id="pro-cinema" lang="ro" xmltv_id="programetv.pro-cinema">Pro Cinema</channel>
+  <channel site="epgshare01.online" site_id="RO1#Pro.Cinema.ro" lang="ro" xmltv_id="epgshare.pro-cinema">Pro Cinema</channel>
+  <channel site="epgshare01.online" site_id="RO1#Pro.Cinema.HD.ro" lang="ro" xmltv_id="epgshare.pro-cinema.2">Pro Cinema</channel>
+  <channel site="programetv.ro" site_id="hbo" lang="ro" xmltv_id="programetv.hbo">HBO</channel>
+  <channel site="epgshare01.online" site_id="RO1#HBO.ro" lang="ro" xmltv_id="epgshare.hbo">HBO</channel>
+  <channel site="epgshare01.online" site_id="RO1#HBO.HD.ro" lang="ro" xmltv_id="epgshare.hbo.2">HBO</channel>
+  <channel site="programetv.ro" site_id="hbo-2" lang="ro" xmltv_id="programetv.hbo-2">HBO 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#HBO.2.ro" lang="ro" xmltv_id="epgshare.hbo-2">HBO 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#HBO.2.HD.ro" lang="ro" xmltv_id="epgshare.hbo-2.2">HBO 2</channel>
+  <channel site="programetv.ro" site_id="hbo-3" lang="ro" xmltv_id="programetv.hbo-3">HBO 3</channel>
+  <channel site="epgshare01.online" site_id="RO1#HBO.3.ro" lang="ro" xmltv_id="epgshare.hbo-3">HBO 3</channel>
+  <channel site="epgshare01.online" site_id="RO1#HBO.3.HD.ro" lang="ro" xmltv_id="epgshare.hbo-3.2">HBO 3</channel>
+  <channel site="programetv.ro" site_id="cinemax" lang="ro" xmltv_id="programetv.cinemax">Cinemax</channel>
+  <channel site="epgshare01.online" site_id="RO1#CineMAX.ro" lang="ro" xmltv_id="epgshare.cinemax">Cinemax</channel>
+  <channel site="epgshare01.online" site_id="RO1#Cinemax.HD.ro" lang="ro" xmltv_id="epgshare.cinemax.2">Cinemax</channel>
+  <channel site="programetv.ro" site_id="cinemax-2" lang="ro" xmltv_id="programetv.cinemax-2">Cinemax 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#Cinemax.2.ro" lang="ro" xmltv_id="epgshare.cinemax-2">Cinemax 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#Cinemax.2.HD.ro" lang="ro" xmltv_id="epgshare.cinemax-2.2">Cinemax 2</channel>
+  <channel site="programetv.ro" site_id="film-now" lang="ro" xmltv_id="programetv.film-now">Film Now</channel>
+  <channel site="epgshare01.online" site_id="RO1#Film.Now.ro" lang="ro" xmltv_id="epgshare.film-now">Film Now</channel>
+  <channel site="epgshare01.online" site_id="RO1#Film.Now.HD.ro" lang="ro" xmltv_id="epgshare.film-now.2">Film Now</channel>
+  <channel site="programetv.ro" site_id="film-cafe" lang="ro" xmltv_id="programetv.film-cafe">Film Cafe</channel>
+  <channel site="epgshare01.online" site_id="RO1#FILM.CAFE.ro" lang="ro" xmltv_id="epgshare.film-cafe">Film Cafe</channel>
+  <channel site="epgshare01.online" site_id="RO1#FILM.CAFE.HD.ro" lang="ro" xmltv_id="epgshare.film-cafe.2">Film Cafe</channel>
+  <channel site="programetv.ro" site_id="filmbox" lang="ro" xmltv_id="programetv.filmbox">FilmBox</channel>
+  <channel site="epgshare01.online" site_id="RO1#Filmbox.ro" lang="ro" xmltv_id="epgshare.filmbox">FilmBox</channel>
+  <channel site="programetv.ro" site_id="filmbox-extra-hd" lang="ro" xmltv_id="programetv.filmbox-extra">FilmBox Extra</channel>
+  <channel site="epgshare01.online" site_id="RO1#FilmBox.Extra.HD.ro" lang="ro" xmltv_id="epgshare.filmbox-extra">FilmBox Extra</channel>
+  <channel site="programetv.ro" site_id="filmbox-premium" lang="ro" xmltv_id="programetv.filmbox-premium">FilmBox Premium</channel>
+  <channel site="epgshare01.online" site_id="RO1#Filmbox.Premium.ro" lang="ro" xmltv_id="epgshare.filmbox-premium">FilmBox Premium</channel>
+  <channel site="programetv.ro" site_id="tv1000" lang="ro" xmltv_id="programetv.tv1000">TV1000</channel>
+  <channel site="epgshare01.online" site_id="RO1#TV1000.ro" lang="ro" xmltv_id="epgshare.tv1000">TV1000</channel>
+  <channel site="programetv.ro" site_id="amc" lang="ro" xmltv_id="programetv.amc">AMC</channel>
+  <channel site="epgshare01.online" site_id="RO1#AMC.ro" lang="ro" xmltv_id="epgshare.amc">AMC</channel>
+  <channel site="epgshare01.online" site_id="RO1#AMC.HD.ro" lang="ro" xmltv_id="epgshare.amc.2">AMC</channel>
+  <channel site="programetv.ro" site_id="warner-tv" lang="ro" xmltv_id="programetv.warner-tv">Warner TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Warner.TV.ro" lang="ro" xmltv_id="epgshare.warner-tv">Warner TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Warner.TV.HD.ro" lang="ro" xmltv_id="epgshare.warner-tv.2">Warner TV</channel>
+  <channel site="programetv.ro" site_id="axn" lang="ro" xmltv_id="programetv.axn">AXN</channel>
+  <channel site="epgshare01.online" site_id="RO1#AXN.ro" lang="ro" xmltv_id="epgshare.axn">AXN</channel>
+  <channel site="epgshare01.online" site_id="RO1#AXN.HD.ro" lang="ro" xmltv_id="epgshare.axn.2">AXN</channel>
+  <channel site="programetv.ro" site_id="axn-white" lang="ro" xmltv_id="programetv.axn-white">AXN White</channel>
+  <channel site="epgshare01.online" site_id="RO1#AXN.White.ro" lang="ro" xmltv_id="epgshare.axn-white">AXN White</channel>
+  <channel site="programetv.ro" site_id="axn-black" lang="ro" xmltv_id="programetv.axn-black">AXN Black</channel>
+  <channel site="epgshare01.online" site_id="RO1#AXN.Black.ro" lang="ro" xmltv_id="epgshare.axn-black">AXN Black</channel>
+  <channel site="programetv.ro" site_id="axn-spin" lang="ro" xmltv_id="programetv.axn-spin">AXN Spin</channel>
+  <channel site="epgshare01.online" site_id="RO1#AXN.Spin.ro" lang="ro" xmltv_id="epgshare.axn-spin">AXN Spin</channel>
+  <channel site="programetv.ro" site_id="bollywood-tv" lang="ro" xmltv_id="programetv.bollywood-tv">Bollywood TV</channel>
+  <channel site="epgshare01.online" site_id="RO2#Bollywood.TV.(HD).ro" lang="ro" xmltv_id="epgshare2.bollywood-tv">Bollywood TV</channel>
+  <channel site="programetv.ro" site_id="disney-channel" lang="ro" xmltv_id="programetv.disney-channel">Disney Channel</channel>
+  <channel site="epgshare01.online" site_id="RO1#Disney.Channel.ro" lang="ro" xmltv_id="epgshare.disney-channel">Disney Channel</channel>
+  <channel site="programetv.ro" site_id="disney-junior" lang="ro" xmltv_id="programetv.disney-junior">Disney Junior</channel>
+  <channel site="epgshare01.online" site_id="RO1#Disney.Junior.ro" lang="ro" xmltv_id="epgshare.disney-junior">Disney Junior</channel>
+  <channel site="programetv.ro" site_id="nickelodeon" lang="ro" xmltv_id="programetv.nickelodeon">Nickelodeon</channel>
+  <channel site="epgshare01.online" site_id="RO1#Nickelodeon.ro" lang="ro" xmltv_id="epgshare.nickelodeon">Nickelodeon</channel>
+  <channel site="epgshare01.online" site_id="RO1#Nickelodeon.HD.ro" lang="ro" xmltv_id="epgshare.nickelodeon.2">Nickelodeon</channel>
+  <channel site="programetv.ro" site_id="nick-jr" lang="ro" xmltv_id="programetv.nick-jr">Nick Jr.</channel>
+  <channel site="epgshare01.online" site_id="RO1#Nick.Jr.ro" lang="ro" xmltv_id="epgshare.nick-jr">Nick Jr.</channel>
+  <channel site="programetv.ro" site_id="nicktoons" lang="ro" xmltv_id="programetv.nicktoons">Nicktoons</channel>
+  <channel site="epgshare01.online" site_id="RO1#Nicktoons.ro" lang="ro" xmltv_id="epgshare.nicktoons">Nicktoons</channel>
+  <channel site="programetv.ro" site_id="teennick" lang="ro" xmltv_id="programetv.teennick">TeenNick</channel>
+  <channel site="epgshare01.online" site_id="RO1#TeenNick.ro" lang="ro" xmltv_id="epgshare.teennick">TeenNick</channel>
+  <channel site="programetv.ro" site_id="cartoon-network" lang="ro" xmltv_id="programetv.cartoon-network">Cartoon Network</channel>
+  <channel site="epgshare01.online" site_id="RO1#Cartoon.Network.ro" lang="ro" xmltv_id="epgshare.cartoon-network">Cartoon Network</channel>
+  <channel site="epgshare01.online" site_id="RO1#Cartoonito.ro" lang="ro" xmltv_id="epgshare.cartoonito">Cartoonito</channel>
+  <channel site="epgshare01.online" site_id="RO2#Cartoonito.ro" lang="ro" xmltv_id="epgshare2.cartoonito">Cartoonito</channel>
+  <channel site="programetv.ro" site_id="minimax" lang="ro" xmltv_id="programetv.minimax">Minimax</channel>
+  <channel site="epgshare01.online" site_id="RO1#Minimax.ro" lang="ro" xmltv_id="epgshare.minimax">Minimax</channel>
+  <channel site="programetv.ro" site_id="jimjam" lang="ro" xmltv_id="programetv.jimjam">JimJam</channel>
+  <channel site="epgshare01.online" site_id="RO1#Jimjam.ro" lang="ro" xmltv_id="epgshare.jimjam">JimJam</channel>
+  <channel site="programetv.ro" site_id="duck-tv" lang="ro" xmltv_id="programetv.duck-tv">Duck TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Duck.TV.ro" lang="ro" xmltv_id="epgshare.duck-tv">Duck TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Duck.TV.HD.ro" lang="ro" xmltv_id="epgshare.duck-tv.2">Duck TV</channel>
+  <channel site="programetv.ro" site_id="acasa" lang="ro" xmltv_id="programetv.acasa">Acasă TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Acasa.ro" lang="ro" xmltv_id="epgshare.acasa">Acasă TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Acasa.HD.ro" lang="ro" xmltv_id="epgshare.acasa.2">Acasă TV</channel>
+  <channel site="programetv.ro" site_id="acasa-gold" lang="ro" xmltv_id="programetv.acasa-gold">Acasă Gold</channel>
+  <channel site="epgshare01.online" site_id="RO1#Acasa.Gold.ro" lang="ro" xmltv_id="epgshare.acasa-gold">Acasă Gold</channel>
+  <channel site="epgshare01.online" site_id="RO1#Acasa.Gold.HD.ro" lang="ro" xmltv_id="epgshare.acasa-gold.2">Acasă Gold</channel>
+  <channel site="programetv.ro" site_id="happy-channel" lang="ro" xmltv_id="programetv.happy-channel">Happy TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Happy.Channel.ro" lang="ro" xmltv_id="epgshare.happy-channel">Happy TV</channel>
+  <channel site="epgshare01.online" site_id="RO1#Happy.Channel.HD.ro" lang="ro" xmltv_id="epgshare.happy-channel.2">Happy TV</channel>
+  <channel site="programetv.ro" site_id="diva" lang="ro" xmltv_id="programetv.diva">Diva</channel>
+  <channel site="epgshare01.online" site_id="RO1#Diva.ro" lang="ro" xmltv_id="epgshare.diva">Diva</channel>
+  <channel site="programetv.ro" site_id="epic-drama" lang="ro" xmltv_id="programetv.epic-drama">Epic Drama</channel>
+  <channel site="epgshare01.online" site_id="RO1#Epic.Drama.ro" lang="ro" xmltv_id="epgshare.epic-drama">Epic Drama</channel>
+  <channel site="epgshare01.online" site_id="RO1#BBC.First.ro" lang="ro" xmltv_id="epgshare.bbc-first">BBC First</channel>
+  <channel site="epgshare01.online" site_id="RO2#BBC.First.(HD).ro" lang="ro" xmltv_id="epgshare2.bbc-first">BBC First</channel>
+  <channel site="programetv.ro" site_id="tdc" lang="ro" xmltv_id="programetv.dizi">Dizi</channel>
+  <channel site="epgshare01.online" site_id="RO1#Timeless.Dizi.Channel.HD.ro" lang="ro" xmltv_id="epgshare.dizi">Dizi</channel>
+  <channel site="programetv.ro" site_id="comedy-central" lang="ro" xmltv_id="programetv.comedy-central">Comedy Central</channel>
+  <channel site="epgshare01.online" site_id="RO1#Comedy.Central.ro" lang="ro" xmltv_id="epgshare.comedy-central">Comedy Central</channel>
+  <channel site="epgshare01.online" site_id="RO1#Comedy.Central.HD.ro" lang="ro" xmltv_id="epgshare.comedy-central.2">Comedy Central</channel>
+  <channel site="programetv.ro" site_id="tlc" lang="ro" xmltv_id="programetv.tlc">TLC</channel>
+  <channel site="epgshare01.online" site_id="RO1#TLC.ro" lang="ro" xmltv_id="epgshare.tlc">TLC</channel>
+  <channel site="programetv.ro" site_id="travel-channel" lang="ro" xmltv_id="programetv.travel-channel">Travel Channel</channel>
+  <channel site="epgshare01.online" site_id="RO1#Travel.Channel.ro" lang="ro" xmltv_id="epgshare.travel-channel">Travel Channel</channel>
+  <channel site="epgshare01.online" site_id="RO1#Travel.Channel.HD.ro" lang="ro" xmltv_id="epgshare.travel-channel.2">Travel Channel</channel>
+  <channel site="programetv.ro" site_id="travel-mix" lang="ro" xmltv_id="programetv.travel-mix">Travel Mix</channel>
+  <channel site="epgshare01.online" site_id="RO1#Travel.Mix.ro" lang="ro" xmltv_id="epgshare.travel-mix">Travel Mix</channel>
+  <channel site="programetv.ro" site_id="tv-paprika" lang="ro" xmltv_id="programetv.paprika">Paprika</channel>
+  <channel site="epgshare01.online" site_id="RO1#TV.Paprika.ro" lang="ro" xmltv_id="epgshare.paprika">Paprika</channel>
+  <channel site="epgshare01.online" site_id="RO1#TV.Paprika.HD.ro" lang="ro" xmltv_id="epgshare.paprika.2">Paprika</channel>
+  <channel site="programetv.ro" site_id="hgtv-hd" lang="ro" xmltv_id="programetv.hgtv">HGTV</channel>
+  <channel site="epgshare01.online" site_id="RO1#HGTV.HD.ro" lang="ro" xmltv_id="epgshare.hgtv">HGTV</channel>
+  <channel site="epgshare01.online" site_id="RO2#HGTV.ro" lang="ro" xmltv_id="epgshare2.hgtv">HGTV</channel>
+  <channel site="epgshare01.online" site_id="RO2#Fishing.and.Hunting.(HD).ro" lang="ro" xmltv_id="epgshare2.fish-hunting">Fish &amp; Hunting TV</channel>
+</channels>

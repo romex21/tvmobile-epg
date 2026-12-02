@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Canalele de sport pentru care se descarca ghidul (format iptv-org/epg).
+  Fiecare canal are doua surse:
+    - programetv.ro (sursa principala)
+    - epgshare01.online, fisierul pentru Romania RO1 (rezerva, varianta SD si HD)
+  xmltv_id este un ID propriu, folosit apoi in sport_channels.json.
+-->
+<channels>
+  <!-- Sursa principala: programetv.ro -->
+  <channel site="programetv.ro" site_id="digi-sport-1" lang="ro" xmltv_id="programetv.DigiSport1">Digi Sport 1</channel>
+  <channel site="programetv.ro" site_id="digi-sport-2" lang="ro" xmltv_id="programetv.DigiSport2">Digi Sport 2</channel>
+  <channel site="programetv.ro" site_id="digi-sport-3" lang="ro" xmltv_id="programetv.DigiSport3">Digi Sport 3</channel>
+  <channel site="programetv.ro" site_id="digi-sport-4" lang="ro" xmltv_id="programetv.DigiSport4">Digi Sport 4</channel>
+  <channel site="programetv.ro" site_id="prima-sport-1" lang="ro" xmltv_id="programetv.PrimaSport1">Prima Sport 1</channel>
+  <channel site="programetv.ro" site_id="prima-sport-2" lang="ro" xmltv_id="programetv.PrimaSport2">Prima Sport 2</channel>
+  <channel site="programetv.ro" site_id="prima-sport-3" lang="ro" xmltv_id="programetv.PrimaSport3">Prima Sport 3</channel>
+  <channel site="programetv.ro" site_id="prima-sport-4" lang="ro" xmltv_id="programetv.PrimaSport4">Prima Sport 4</channel>
+  <channel site="programetv.ro" site_id="eurosport-1" lang="ro" xmltv_id="programetv.Eurosport1">Eurosport 1</channel>
+  <channel site="programetv.ro" site_id="eurosport-2" lang="ro" xmltv_id="programetv.Eurosport2">Eurosport 2</channel>
+  <channel site="programetv.ro" site_id="pro-arena" lang="ro" xmltv_id="programetv.ProArena">Pro Arena</channel>
+
+  <!-- Rezerva: epgshare01.online (un singur fisier pentru toate canalele) -->
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.1.ro" lang="ro" xmltv_id="epgshare.DigiSport1">Digi Sport 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.1.HD.ro" lang="ro" xmltv_id="epgshare.DigiSport1HD">Digi Sport 1 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.2.ro" lang="ro" xmltv_id="epgshare.DigiSport2">Digi Sport 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.2.HD.ro" lang="ro" xmltv_id="epgshare.DigiSport2HD">Digi Sport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.3.ro" lang="ro" xmltv_id="epgshare.DigiSport3">Digi Sport 3</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.3.HD.ro" lang="ro" xmltv_id="epgshare.DigiSport3HD">Digi Sport 3 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.4.ro" lang="ro" xmltv_id="epgshare.DigiSport4">Digi Sport 4</channel>
+  <channel site="epgshare01.online" site_id="RO1#Digi.Sport.4.HD.ro" lang="ro" xmltv_id="epgshare.DigiSport4HD">Digi Sport 4 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.1.ro" lang="ro" xmltv_id="epgshare.PrimaSport1">Prima Sport 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.1.HD.ro" lang="ro" xmltv_id="epgshare.PrimaSport1HD">Prima Sport 1 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.2.ro" lang="ro" xmltv_id="epgshare.PrimaSport2">Prima Sport 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.2.HD.ro" lang="ro" xmltv_id="epgshare.PrimaSport2HD">Prima Sport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.3.ro" lang="ro" xmltv_id="epgshare.PrimaSport3">Prima Sport 3</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.3.HD.ro" lang="ro" xmltv_id="epgshare.PrimaSport3HD">Prima Sport 3 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.4.ro" lang="ro" xmltv_id="epgshare.PrimaSport4">Prima Sport 4</channel>
+  <channel site="epgshare01.online" site_id="RO1#Prima.Sport.4.HD.ro" lang="ro" xmltv_id="epgshare.PrimaSport4HD">Prima Sport 4 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Eurosport.1.ro" lang="ro" xmltv_id="epgshare.Eurosport1">Eurosport 1</channel>
+  <channel site="epgshare01.online" site_id="RO1#Eurosport.1.HD.ro" lang="ro" xmltv_id="epgshare.Eurosport1HD">Eurosport 1 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Eurosport.2.ro" lang="ro" xmltv_id="epgshare.Eurosport2">Eurosport 2</channel>
+  <channel site="epgshare01.online" site_id="RO1#Eurosport.2.HD.ro" lang="ro" xmltv_id="epgshare.Eurosport2HD">Eurosport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="RO1#Pro.Arena.ro" lang="ro" xmltv_id="epgshare.ProArena">Pro Arena</channel>
+  <channel site="epgshare01.online" site_id="RO1#Pro.Arena.HD.ro" lang="ro" xmltv_id="epgshare.ProArenaHD">Pro Arena HD</channel>
+</channels>

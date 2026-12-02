@@ -1,10 +1,11 @@
 # Ghid sport – TV Mobile Romania
 
-Programul TV al canalelor de sport, actualizat automat de 2 ori pe zi (05:17 și 17:17, ora României iarna) și publicat la:
+Programul TV pentru TV Mobile Romania, actualizat automat de 2 ori pe zi (05:17 și 17:17, ora României iarna) și publicat la:
 
-https://romex21.github.io/tvmobile-epg/sport.json
+- https://romex21.github.io/tvmobile-epg/sport.json – canalele de sport, pentru „Program TV” din categoria Sport
+- https://romex21.github.io/tvmobile-epg/epg.json – toate canalele din aplicație care au ghid, pentru „Acum / Urmează”
 
-Aplicația TV Mobile Romania descarcă fișierul, îl păstrează local și arată programul în categoria Sport.
+Aplicația descarcă fișierele, le păstrează local și arată programul.
 
 **Canale:** Digi Sport 1–4, Prima Sport 1–4, Eurosport 1–2, Pro Arena
 **Surse:** programetv.ro (principală) și epgshare01.online (rezervă), descărcate cu [iptv-org/epg](https://github.com/iptv-org/epg)
@@ -13,9 +14,11 @@ Aplicația TV Mobile Romania descarcă fișierul, îl păstrează local și arat
 
 | Fișier | Ce face |
 |---|---|
-| `sport.channels.xml` | canalele și sursele lor, în formatul iptv-org/epg |
+| `sport.channels.xml` | canalele de sport și sursele lor, în formatul iptv-org/epg |
 | `sport_channels.json` | numele afișate în aplicație, grupele și ordinea surselor |
-| `scripts/build_sport_json.py` | transformă ghidul XMLTV în `sport.json` (72 de ore, doar emisiunile neterminate) |
+| `epg.channels.xml` | canalele din aplicație cu ghid și sursele lor |
+| `epg_channels.json` | ID-urile (epgId din aplicație), numele, categoria și ordinea surselor |
+| `scripts/build_sport_json.py` | transformă ghidul XMLTV în `sport.json` (72 de ore) și `epg.json` (48 de ore), doar emisiunile neterminate |
 | `.github/workflows/sport-epg.yml` | rularea automată și publicarea pe GitHub Pages |
 
 ## Întreținere

@@ -1,6 +1,6 @@
-# Ghid sport pentru TV Mobile Romania
-# Ruleaza automat de 2 ori pe zi, descarca programul canalelor de sport,
-# construieste sport.json si il publica pe GitHub Pages.
+# Ghid TV pentru TV Mobile Romania
+# Ruleaza automat de 2 ori pe zi, descarca programul canalelor,
+# construieste sport.json si epg.json si le publica pe GitHub Pages.
 name: Ghid sport
 
 on:
@@ -50,6 +50,16 @@ jobs:
           curl -fsSL "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/sport.json" -o previous.json \
             || echo '{}' > previous.json
 
+      - name: Descarca programul pentru toate canalele din aplicatie (2 zile)
+        working-directory: grabber
+        continue-on-error: true
+        run: npm run grab --- --channels=../epg.channels.xml --output=../epg_guide.xml --days=2 --maxConnections=2 --delay=500
+
+      - name: Ghidul canalelor publicat anterior
+        run: |
+          curl -fsSL "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/epg.json" -o previous_epg.json \
+            || echo '{}' > previous_epg.json
+
       - name: Python
         uses: actions/setup-python@v5
         with:
@@ -57,6 +67,9 @@ jobs:
 
       - name: Construieste sport.json
         run: python scripts/build_sport_json.py --guide guide.xml --channels sport_channels.json --previous previous.json --out public/sport.json
+
+      - name: Construieste epg.json (Acum / Urmeaza pe fiecare canal)
+        run: python scripts/build_sport_json.py --guide epg_guide.xml --channels epg_channels.json --previous previous_epg.json --out public/epg.json --hours 48
 
       - name: Pregateste publicarea
         uses: actions/upload-pages-artifact@v3
